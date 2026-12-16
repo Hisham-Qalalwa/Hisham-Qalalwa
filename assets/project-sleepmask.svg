@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-label="AI Sleep Mask: Comfort-first sleep mask that continuously monitors vital signs, with a mobile app and neural-network analysis of the physiological data for sleep-disorder diagnosis.">
+<defs>
+  <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#060A16"/><stop offset="1" stop-color="#0E1733"/>
+  </linearGradient>
+  <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFE29A"/><stop offset=".5" stop-color="#F5C451"/><stop offset="1" stop-color="#E09A2D"/>
+  </linearGradient>
+  <linearGradient id="edge3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F5C451" stop-opacity=".75"/>
+    <stop offset=".5" stop-color="#F5C451" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#2DD4BF" stop-opacity=".55"/>
+  </linearGradient>
+  <pattern id="grid3" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/>
+  </pattern>
+  <radialGradient id="glow"><stop offset="0" stop-color="#2DD4BF" stop-opacity=".28"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="620" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="620" height="300" fill="url(#bg3)"/>
+  <rect width="620" height="300" fill="url(#grid3)"/>
+  <circle cx="560" cy="40" r="170" fill="url(#glow)"><animate attributeName="r" values="150;190;150" dur="7s" repeatCount="indefinite"/></circle>
+</g>
+<rect x=".75" y=".75" width="618.5" height="298.5" rx="21.5" fill="none" stroke="url(#edge3)" stroke-width="1.5"/>
+<g font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+  <g transform="translate(520 34)">
+    <rect width="64" height="64" rx="18" fill="#2DD4BF" fill-opacity=".12" stroke="#2DD4BF" stroke-opacity=".5"/>
+    <g transform="translate(32 32)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 2 h7 l4 -10 l6 18 l4 -10 h11"/></g>
+  </g>
+  <text x="32" y="52" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#2DD4BF">MEDICAL AI RESEARCH · ISEF</text>
+  <text x="32" y="98" font-size="32" font-weight="800" fill="#EEF2FA" letter-spacing="-.5">AI Sleep Mask</text>
+  <text x="32" y="142" font-size="15" fill="#93A0BC">Comfort-first sleep mask that continuously monitors vital</text><text x="32" y="166" font-size="15" fill="#93A0BC">signs, with a mobile app and neural-network analysis of</text><text x="32" y="190" font-size="15" fill="#93A0BC">the physiological data for sleep-disorder diagnosis.</text>
+  <rect x="32.0" y="226" width="133.0" height="26" rx="13" fill="#2DD4BF" fill-opacity=".10" stroke="#2DD4BF" stroke-opacity=".45"/><text x="98.5" y="243.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#2DD4BF">Neural Networks</text><rect x="173.0" y="226" width="44.2" height="26" rx="13" fill="#2DD4BF" fill-opacity=".10" stroke="#2DD4BF" stroke-opacity=".45"/><text x="195.1" y="243.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#2DD4BF">IoT</text><rect x="225.2" y="226" width="96.0" height="26" rx="13" fill="#2DD4BF" fill-opacity=".10" stroke="#2DD4BF" stroke-opacity=".45"/><text x="273.2" y="243.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#2DD4BF">Mobile App</text><rect x="329.2" y="226" width="155.2" height="26" rx="13" fill="#2DD4BF" fill-opacity=".10" stroke="#2DD4BF" stroke-opacity=".45"/><text x="406.8" y="243.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#2DD4BF">Biomedical Signals</text>
+  <text x="32" y="280" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#93A0BC">github.com/Hisham-Qalalwa/AI-Yield-Assessment</text>
+</g>
+</svg>

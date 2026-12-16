@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-label="Aqarak: ERP and CRM for real-estate companies: property inventory, listings, leads, agent activity and the full transaction pipeline from first enquiry to closing.">
+<defs>
+  <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#060A16"/><stop offset="1" stop-color="#0E1733"/>
+  </linearGradient>
+  <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFE29A"/><stop offset=".5" stop-color="#F5C451"/><stop offset="1" stop-color="#E09A2D"/>
+  </linearGradient>
+  <linearGradient id="edge3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F5C451" stop-opacity=".75"/>
+    <stop offset=".5" stop-color="#F5C451" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#2DD4BF" stop-opacity=".55"/>
+  </linearGradient>
+  <pattern id="grid3" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/>
+  </pattern>
+  <radialGradient id="glow"><stop offset="0" stop-color="#60A5FA" stop-opacity=".28"/><stop offset="1" stop-color="#60A5FA" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="620" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="620" height="300" fill="url(#bg3)"/>
+  <rect width="620" height="300" fill="url(#grid3)"/>
+  <circle cx="560" cy="40" r="170" fill="url(#glow)"><animate attributeName="r" values="150;190;150" dur="7s" repeatCount="indefinite"/></circle>
+</g>
+<rect x=".75" y=".75" width="618.5" height="298.5" rx="21.5" fill="none" stroke="url(#edge3)" stroke-width="1.5"/>
+<g font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+  <g transform="translate(520 34)">
+    <rect width="64" height="64" rx="18" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".5"/>
+    <g transform="translate(32 32)" fill="none" stroke="#60A5FA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-15 -1 L0 -14 L15 -1"/><path d="M-11 -4 V14 H11 V-4"/><path d="M-4 14 V4 H4 V14"/></g>
+  </g>
+  <text x="32" y="52" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#60A5FA">REAL-ESTATE ERP &amp; CRM</text>
+  <text x="32" y="98" font-size="32" font-weight="800" fill="#EEF2FA" letter-spacing="-.5">Aqarak</text>
+  <text x="32" y="142" font-size="15" fill="#93A0BC">ERP and CRM for real-estate companies: property inventory,</text><text x="32" y="166" font-size="15" fill="#93A0BC">listings, leads, agent activity and the full transaction</text><text x="32" y="190" font-size="15" fill="#93A0BC">pipeline from first enquiry to closing.</text>
+  <rect x="32.0" y="226" width="44.2" height="26" rx="13" fill="#60A5FA" fill-opacity=".10" stroke="#60A5FA" stroke-opacity=".45"/><text x="54.1" y="243.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#60A5FA">CRM</text><rect x="84.2" y="226" width="44.2" height="26" rx="13" fill="#60A5FA" fill-opacity=".10" stroke="#60A5FA" stroke-opacity=".45"/><text x="106.3" y="243.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#60A5FA">ERP</text><rect x="136.4" y="226" width="118.2" height="26" rx="13" fill="#60A5FA" fill-opacity=".10" stroke="#60A5FA" stroke-opacity=".45"/><text x="195.5" y="243.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#60A5FA">Multi-company</text><rect x="262.6" y="226" width="88.6" height="26" rx="13" fill="#60A5FA" fill-opacity=".10" stroke="#60A5FA" stroke-opacity=".45"/><text x="306.9" y="243.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#60A5FA">Pipelines</text>
+  <text x="32" y="280" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#93A0BC">multi-company SaaS</text>
+</g>
+</svg>
