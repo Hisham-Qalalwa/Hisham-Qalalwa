@@ -407,7 +407,55 @@ def footer():
     write("footer.svg", svg)
 
 
+# ---------------------------------------------------------------- quick facts
+def quickfacts():
+    tiles = [
+        ("BASED IN", "Nablus · Ramallah · Palestine", "International hub in Cyprus", GOLD),
+        ("LEADS", "BinX Tech · The Manager", "Founder, Chairman & CEO · General Manager", TEAL),
+        ("JUDGES", "World Robot Olympiad", "International judge · Future Engineers", BLUE),
+        ("RESEARCHES", "AI × Medicine", "Neural networks for health monitoring", GOLD),
+        ("BUILDS", "SaaS · ERP / CRM · AI", "and autonomous robots", TEAL),
+        ("SPEAKS", "Arabic · English", "Native, published poet · Professional", BLUE),
+    ]
+    W, cols, gap, th = 1280, 3, 16, 118
+    tw = (W - gap * (cols - 1)) / cols
+    rows = len(tiles) // cols
+    mission_y = rows * (th + gap)
+    H = mission_y + 76
+    parts = []
+    for i, (k, v, sub, c) in enumerate(tiles):
+        x = (i % cols) * (tw + gap)
+        y = (i // cols) * (th + gap)
+        parts.append(f"""
+  <g class="fade" style="animation-delay:{.08 * i + .1:.2f}s">
+    <rect x="{x + .75:.1f}" y="{y + .75:.1f}" width="{tw - 1.5:.1f}" height="{th - 1.5}" rx="18" fill="url(#bg7)" stroke="url(#edge7)" stroke-width="1.5"/>
+    <rect x="{x + 24:.1f}" y="{y + 26}" width="4" height="66" rx="2" fill="{c}"/>
+    <text x="{x + 42:.1f}" y="{y + 40}" font-family="{MONO}" font-size="12" font-weight="700" letter-spacing="2.4" fill="{c}">{e(k)}</text>
+    <text x="{x + 42:.1f}" y="{y + 70}" font-size="21" font-weight="800" fill="{TEXT}">{e(v)}</text>
+    <text x="{x + 42:.1f}" y="{y + 94}" font-size="14" fill="{MUTED}">{e(sub)}</text>
+  </g>""")
+    parts.append(f"""
+  <g class="fade" style="animation-delay:.6s">
+    <rect x=".75" y="{mission_y + .75}" width="{W - 1.5}" height="58.5" rx="18" fill="url(#bg7)" stroke="url(#edge7)" stroke-width="1.5"/>
+    <text x="28" y="{mission_y + 36}" font-family="{MONO}" font-size="12" font-weight="700" letter-spacing="2.4" fill="{GOLD}">MISSION</text>
+    <text x="140" y="{mission_y + 37}" font-size="19" font-weight="700" fill="{TEXT}">Build from Palestine, at a global standard. <tspan fill="{MUTED}" font-weight="500">Strategy · Operations · Engineering, every day.</tspan></text>
+  </g>""")
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Quick facts: based in Nablus and Ramallah, Palestine, with a hub in Cyprus; leads BinX Tech and The Manager; WRO international judge; AI and medicine researcher; builds SaaS, ERP, CRM, AI and robots; speaks Arabic and English.">
+<defs>{defs_common(7)}</defs>
+<style>
+  .fade {{ opacity: 0; animation: in .8s ease forwards; }}
+  @keyframes in {{ from {{ opacity: 0; transform: translateY(8px) }} to {{ opacity: 1; transform: none }} }}
+  @media (prefers-reduced-motion: reduce) {{ .fade {{ animation: none; opacity: 1 }} }}
+</style>
+<g font-family="{FONT}">{''.join(parts)}
+</g>
+</svg>
+"""
+    write("quickfacts.svg", svg)
+
+
 banner()
+quickfacts()
 highlights()
 section("about", "About Me", "01 // WHO I AM")
 section("building", "What I'm Building", "02 // BINX TECH ECOSYSTEM")

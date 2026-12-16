@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="344" viewBox="0 0 1280 344" role="img" aria-label="Quick facts: based in Nablus and Ramallah, Palestine, with a hub in Cyprus; leads BinX Tech and The Manager; WRO international judge; AI and medicine researcher; builds SaaS, ERP, CRM, AI and robots; speaks Arabic and English.">
+<defs>
+  <linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#060A16"/><stop offset="1" stop-color="#0E1733"/>
+  </linearGradient>
+  <linearGradient id="gold7" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFE29A"/><stop offset=".5" stop-color="#F5C451"/><stop offset="1" stop-color="#E09A2D"/>
+  </linearGradient>
+  <linearGradient id="edge7" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F5C451" stop-opacity=".75"/>
+    <stop offset=".5" stop-color="#F5C451" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#2DD4BF" stop-opacity=".55"/>
+  </linearGradient>
+  <pattern id="grid7" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/>
+  </pattern></defs>
+<style>
+  .fade { opacity: 0; animation: in .8s ease forwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+  @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1 } }
+</style>
+<g font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+  <g class="fade" style="animation-delay:0.10s">
+    <rect x="0.8" y="0.8" width="414.5" height="116.5" rx="18" fill="url(#bg7)" stroke="url(#edge7)" stroke-width="1.5"/>
+    <rect x="24.0" y="26" width="4" height="66" rx="2" fill="#F5C451"/>
+    <text x="42.0" y="40" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#F5C451">BASED IN</text>
+    <text x="42.0" y="70" font-size="21" font-weight="800" fill="#EEF2FA">Nablus · Ramallah · Palestine</text>
+    <text x="42.0" y="94" font-size="14" fill="#93A0BC">International hub in Cyprus</text>
+  </g>
+  <g class="fade" style="animation-delay:0.18s">
+    <rect x="432.8" y="0.8" width="414.5" height="116.5" rx="18" fill="url(#bg7)" stroke="url(#edge7)" stroke-width="1.5"/>
+    <rect x="456.0" y="26" width="4" height="66" rx="2" fill="#2DD4BF"/>
+    <text x="474.0" y="40" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#2DD4BF">LEADS</text>
+    <text x="474.0" y="70" font-size="21" font-weight="800" fill="#EEF2FA">BinX Tech · The Manager</text>
+    <text x="474.0" y="94" font-size="14" fill="#93A0BC">Founder, Chairman &amp; CEO · General Manager</text>
+  </g>
+  <g class="fade" style="animation-delay:0.26s">
+    <rect x="864.8" y="0.8" width="414.5" height="116.5" rx="18" fill="url(#bg7)" stroke="url(#edge7)" stroke-width="1.5"/>
+    <rect x="888.0" y="26" width="4" height="66" rx="2" fill="#60A5FA"/>
+    <text x="906.0" y="40" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#60A5FA">JUDGES</text>
+    <text x="906.0" y="70" font-size="21" font-weight="800" fill="#EEF2FA">World Robot Olympiad</text>
+    <text x="906.0" y="94" font-size="14" fill="#93A0BC">International judge · Future Engineers</text>
+  </g>
+  <g class="fade" style="animation-delay:0.34s">
+    <rect x="0.8" y="134.8" width="414.5" height="116.5" rx="18" fill="url(#bg7)" stroke="url(#edge7)" stroke-width="1.5"/>
+    <rect x="24.0" y="160" width="4" height="66" rx="2" fill="#F5C451"/>
+    <text x="42.0" y="174" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#F5C451">RESEARCHES</text>
+    <text x="42.0" y="204" font-size="21" font-weight="800" fill="#EEF2FA">AI × Medicine</text>
+    <text x="42.0" y="228" font-size="14" fill="#93A0BC">Neural networks for health monitoring</text>
+  </g>
+  <g class="fade" style="animation-delay:0.42s">
+    <rect x="432.8" y="134.8" width="414.5" height="116.5" rx="18" fill="url(#bg7)" stroke="url(#edge7)" stroke-width="1.5"/>
+    <rect x="456.0" y="160" width="4" height="66" rx="2" fill="#2DD4BF"/>
+    <text x="474.0" y="174" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#2DD4BF">BUILDS</text>
+    <text x="474.0" y="204" font-size="21" font-weight="800" fill="#EEF2FA">SaaS · ERP / CRM · AI</text>
+    <text x="474.0" y="228" font-size="14" fill="#93A0BC">and autonomous robots</text>
+  </g>
+  <g class="fade" style="animation-delay:0.50s">
+    <rect x="864.8" y="134.8" width="414.5" height="116.5" rx="18" fill="url(#bg7)" stroke="url(#edge7)" stroke-width="1.5"/>
+    <rect x="888.0" y="160" width="4" height="66" rx="2" fill="#60A5FA"/>
+    <text x="906.0" y="174" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#60A5FA">SPEAKS</text>
+    <text x="906.0" y="204" font-size="21" font-weight="800" fill="#EEF2FA">Arabic · English</text>
+    <text x="906.0" y="228" font-size="14" fill="#93A0BC">Native, published poet · Professional</text>
+  </g>
+  <g class="fade" style="animation-delay:.6s">
+    <rect x=".75" y="268.75" width="1278.5" height="58.5" rx="18" fill="url(#bg7)" stroke="url(#edge7)" stroke-width="1.5"/>
+    <text x="28" y="304" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#F5C451">MISSION</text>
+    <text x="140" y="305" font-size="19" font-weight="700" fill="#EEF2FA">Build from Palestine, at a global standard. <tspan fill="#93A0BC" font-weight="500">Strategy · Operations · Engineering, every day.</tspan></text>
+  </g>
+</g>
+</svg>

@@ -23,26 +23,13 @@
 
 <img src="./assets/title-about.svg" width="100%" alt="About Me"/>
 
-I'm **Hisham Qalalwa**, a software engineer and technology founder from **Palestine** 🇵🇸.
+I'm **Hisham Qalalwa**, a software engineer and technology founder from **Palestine**.
 
 I'm the **Founder, Chairman & CEO of [BinX Tech](https://www.binxtech.com)**, an AI-driven technology company with a headquarters in Rafidia, Nablus and an international branch in **Cyprus**. I also serve as **General Manager of The Manager**, leading a distributed team that ships web, desktop, mobile and AI products.
 
 I'm an engineer by training and an executive by practice. I design the platforms, write the systems, and own the strategy, P&L and board agenda above them. Outside the company I'm an **international judge at the World Robot Olympiad**, a published **AI × medicine researcher**, and a Computer Science student at **Palestine Technical University – Kadoorie**.
 
-```python
-class HishamQalalwa:
-    based_in   = ["Nablus", "Ramallah", "Palestine"] + ["Cyprus 🌍"]
-    roles      = {
-        "BinX Tech":   "Founder, Chairman of the Board & CEO",
-        "The Manager": "General Manager",
-        "WRO":         "International Judge · Future Engineers",
-        "Research":    "Independent Scientific Researcher · AI × Medicine",
-    }
-    builds     = ["SaaS platforms", "ERP / CRM", "AI services", "autonomous robots"]
-    altitudes  = ("strategy", "operations", "engineering")   # all three, every day
-    languages  = {"Arabic": "native · published poet", "English": "professional"}
-    mission    = "Build from Palestine, at a global standard."
-```
+<img src="./assets/quickfacts.svg" width="100%" alt="Quick facts: Nablus and Ramallah, Palestine, with a hub in Cyprus. Leads BinX Tech and The Manager. WRO international judge. AI and medicine researcher. Builds SaaS, ERP, CRM, AI and robots. Speaks Arabic and English."/>
 
 <br/>
 
