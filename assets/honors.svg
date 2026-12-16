@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Rankings and awards">
+<defs>
+  <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#060A16"/><stop offset="1" stop-color="#0E1733"/>
+  </linearGradient>
+  <linearGradient id="gold5" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFE29A"/><stop offset=".5" stop-color="#F5C451"/><stop offset="1" stop-color="#E09A2D"/>
+  </linearGradient>
+  <linearGradient id="edge5" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F5C451" stop-opacity=".75"/>
+    <stop offset=".5" stop-color="#F5C451" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#2DD4BF" stop-opacity=".55"/>
+  </linearGradient>
+  <pattern id="grid5" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/>
+  </pattern></defs>
+<style>
+  .fade { opacity: 0; animation: in .8s ease forwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+  @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1 } }
+</style>
+<g font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+  <g class="fade" style="animation-delay:0.10s">
+    <rect x="0.8" y="0.8" width="411.8" height="148.5" rx="18" fill="url(#bg5)" stroke="url(#edge5)" stroke-width="1.5"/>
+    <text x="26.0" y="62" font-size="38" font-weight="800" fill="#F5C451" letter-spacing="-.5">#39</text>
+    <text x="387.3" y="40" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#F5C451" opacity=".9">WORLDWIDE</text>
+    <text x="26.0" y="98" font-size="16" font-weight="700" fill="#EEF2FA">Favikon Top 200 · Robotics &amp; Deep Tech</text>
+    <text x="26.0" y="122" font-size="13.5" fill="#93A0BC">July 2026 · #1 in Palestine</text>
+  </g>
+  <g class="fade" style="animation-delay:0.18s">
+    <rect x="434.1" y="0.8" width="411.8" height="148.5" rx="18" fill="url(#bg5)" stroke="url(#edge5)" stroke-width="1.5"/>
+    <text x="459.3" y="62" font-size="38" font-weight="800" fill="#2DD4BF" letter-spacing="-.5">TOP 30</text>
+    <text x="820.7" y="40" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#2DD4BF" opacity=".9">WORLD FINALS</text>
+    <text x="459.3" y="98" font-size="16" font-weight="700" fill="#EEF2FA">World Robot Olympiad · Türkiye 2024</text>
+    <text x="459.3" y="122" font-size="13.5" fill="#93A0BC">Future Engineers · raised the flag</text>
+  </g>
+  <g class="fade" style="animation-delay:0.26s">
+    <rect x="867.4" y="0.8" width="411.8" height="148.5" rx="18" fill="url(#bg5)" stroke="url(#edge5)" stroke-width="1.5"/>
+    <text x="892.7" y="62" font-size="38" font-weight="800" fill="#60A5FA" letter-spacing="-.5">1ST</text>
+    <text x="1254.0" y="40" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#60A5FA" opacity=".9">PALESTINE ×2</text>
+    <text x="892.7" y="98" font-size="16" font-weight="700" fill="#EEF2FA">WRO Future Engineers 2023 &amp; 2024</text>
+    <text x="892.7" y="122" font-size="13.5" fill="#93A0BC">Panama 2023 · Türkiye 2024</text>
+  </g>
+  <g class="fade" style="animation-delay:0.34s">
+    <rect x="0.8" y="170.8" width="411.8" height="148.5" rx="18" fill="url(#bg5)" stroke="url(#edge5)" stroke-width="1.5"/>
+    <text x="26.0" y="232" font-size="38" font-weight="800" fill="#F5C451" letter-spacing="-.5">2ND</text>
+    <text x="387.3" y="210" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#F5C451" opacity=".9">OF 300,000+</text>
+    <text x="26.0" y="268" font-size="16" font-weight="700" fill="#EEF2FA">Arab Reading Challenge 2024</text>
+    <text x="26.0" y="292" font-size="13.5" fill="#93A0BC">Represented Palestine in Dubai</text>
+  </g>
+  <g class="fade" style="animation-delay:0.42s">
+    <rect x="434.1" y="170.8" width="411.8" height="148.5" rx="18" fill="url(#bg5)" stroke="url(#edge5)" stroke-width="1.5"/>
+    <text x="459.3" y="232" font-size="38" font-weight="800" fill="#2DD4BF" letter-spacing="-.5">WINNER</text>
+    <text x="820.7" y="210" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#2DD4BF" opacity=".9">GIFTED ARABS 2023</text>
+    <text x="459.3" y="268" font-size="16" font-weight="700" fill="#EEF2FA">Computational thinking &amp; logic</text>
+    <text x="459.3" y="292" font-size="13.5" fill="#93A0BC">2M+ students · 70+ countries</text>
+  </g>
+  <g class="fade" style="animation-delay:0.50s">
+    <rect x="867.4" y="170.8" width="411.8" height="148.5" rx="18" fill="url(#bg5)" stroke="url(#edge5)" stroke-width="1.5"/>
+    <text x="892.7" y="232" font-size="38" font-weight="800" fill="#60A5FA" letter-spacing="-.5">3 YRS</text>
+    <text x="1254.0" y="210" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#60A5FA" opacity=".9">REGENERON ISEF</text>
+    <text x="892.7" y="268" font-size="16" font-weight="700" fill="#EEF2FA">National qualifier, three years running</text>
+    <text x="892.7" y="292" font-size="13.5" fill="#93A0BC">“AYA” research project</text>
+  </g>
+</g>
+</svg>
